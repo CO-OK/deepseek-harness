@@ -1,0 +1,72 @@
+docs/subsystems/workspace.zh.md
+  s_9fbed69faf6e30::t_fbfa101cb01ba6 150
+packages/extensions/tool-cordis/src/api-catalog.ts
+  s_9fbed69faf6e30::t_bb341edfaa3363 2934
+packages/host/apiproxy/src/api/host.schema.ts
+  s_9fbed69faf6e30::t_3f5ff380a0bb74 36-42,48-54
+packages/host/apiproxy/src/api/host.ts
+  s_9fbed69faf6e30::t_3e87f7156492f6 75-78,81
+  s_9fbed69faf6e30::t_0398b749046662 16-21
+packages/client/runtime/src/client/contract/workspaces.ts
+  s_9fbed69faf6e30::t_82f91d7794ea75 45-49,53
+packages/test-support/client-runtime/tests/runtime.client.spec.tsx
+  s_9fbed69faf6e30::t_52a3cf7221496d 399,401
+  s_9fbed69faf6e30::t_546098042cdd26 389-390
+docs/subsystems/workspace.md
+  s_9fbed69faf6e30::t_fbfa101cb01ba6 150
+.agents/notes/implemented/feature/2026-08-14-host-listdirectory-includes-files.i18n.yaml
+  s_9fbed69faf6e30::t_a729b7d88d2c35 1-6
+packages/host/apiproxy/tests/api-proxy-workspace.spec.ts
+  s_9fbed69faf6e30::t_0547e824cf841d 209
+packages/test-support/client-runtime/src/workspaces.ts
+  s_9fbed69faf6e30::t_890230307e75e3 115-117,120
+  s_9fbed69faf6e30::t_bb325030872adf 124,126
+.agents/notes/implemented/feature/2026-08-14-host-listdirectory-includes-files.md
+  s_9fbed69faf6e30::t_c92d161ff311c6 1-50
+packages/host/directory-picker-browse/src/index.ts
+  s_9fbed69faf6e30::t_2b9321767c5dd2 224
+  s_9fbed69faf6e30::t_78d8f83809f962 264-268
+  s_9fbed69faf6e30::t_324b28ce359f94 297
+  s_9fbed69faf6e30::t_24e1b636f960ea 154-156,158-159,162-163,182-184
+  s_9fbed69faf6e30::t_b4fd3488552f66 208
+  s_9fbed69faf6e30::t_f369a6cb80f9a7 157,179
+packages/client/runtime/src/client/workspaces/service.ts
+  s_9fbed69faf6e30::t_cf3b0f37c47623 220-224,228-232
+.agents/notes/implemented/feature/2026-08-14-host-listdirectory-includes-files.zh.md
+  s_9fbed69faf6e30::t_dbcc3458003d55 1-50
+docs/config-catalog.md
+  s_9fbed69faf6e30::t_4fd949b6eeec19 770
+docs/subsystems/workspace.i18n.yaml
+  s_9fbed69faf6e30::t_fbfa101cb01ba6 5-6
+packages/client/ui-directory-picker-browse/src/client/index.ts
+  s_9fbed69faf6e30::t_71f8b4caa16a4d 76
+packages/host/directory-picker/src/index.ts
+  s_9fbed69faf6e30::t_41b4ce7333f385 74-79,89
+  s_9fbed69faf6e30::t_de8682db254e45 35-40
+packages/host/directory-picker-browse/tests/service.spec.ts
+  s_9fbed69faf6e30::t_b098398884a93c 91,96,101
+  s_9fbed69faf6e30::t_6b359ad1139bc7 231-232,238,241-242,245-249,251
+  s_9fbed69faf6e30::t_5dc09a2892f92d 106
+  s_9fbed69faf6e30::t_2673a322298d60 233-234,243-244,250
+  s_9fbed69faf6e30::t_dbad90967e20a2 235-237,239-240
+packages/host/apiproxy/src/api-proxy.ts
+  s_9fbed69faf6e30::t_9bfa0740284cd8 2980-2983
+docs/config-catalog.i18n.yaml
+  s_9fbed69faf6e30::t_324badd4b6319e 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "384f98e95baa41866709139d73d79e566c7c24e9",
+  "prompts": {},
+  "sessions": {
+    "s_9fbed69faf6e30": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a0b8e3c2-4442-434f-9e6b-2f9f14b75526",
+        "model": "MiniMax-M3"
+      },
+      "human_author": "quanwei1 <quanwei1@xiaohongshu.com>"
+    }
+  }
+}
