@@ -8,15 +8,15 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  /* Sides = clearance + 16px so the card lands on the shared content width
-     (input card - 32) at every viewport. */
-  padding: 8px calc(var(--dsh-composer-side-clearance) + 16px) 12px;
+  /* Sides = chat side padding so the takeover card lines up with the input
+     card it replaces at every viewport. */
+  padding: 8px var(--dsh-chat-side-padding, 10px) 12px;
 }
 
 .card {
   overflow: hidden;
   width: 100%;
-  max-width: var(--dsh-chat-content-width);
+  max-width: var(--dsh-chat-content-max-width, 1600px);
   border: 1px solid var(--dsw-alias-state-warn-secondary);
   border-radius: 20px;
   background: var(--dsw-specific-input-major);

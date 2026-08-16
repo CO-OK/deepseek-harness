@@ -15,9 +15,9 @@
   flex: 1 1 auto;
   min-height: 0;
   overflow-y: auto;
-  /* Sides = composer clearance + 16px: on narrow viewports the transcript
-     stays exactly 32px narrower than the input card (the shared width rule). */
-  padding: 16px calc(var(--dsh-composer-side-clearance) + 16px);
+  /* Sides = chat side padding (defaults to 10px, --dsw-chat-side-padding): the
+     transcript fills the center column up to that gap on each side. */
+  padding: 16px var(--dsh-chat-side-padding, 10px);
 }
 
 :global([data-conversation-scroll]) .root {
@@ -32,11 +32,11 @@
   min-height: auto;
 }
 
-/* Message column: shared chat width (ConversationRoot --dsh-chat-content-width),
-   centered on the same axis as the input box (which caps at chat + 16px); the
+/* Message column: shared chat width (ConversationRoot --dsh-chat-content-width,
+   now 100% of the center column with a content-max-width safety cap); the
    scroller itself stays full-bleed. */
 .column {
-  max-width: var(--dsh-chat-content-width);
+  max-width: var(--dsh-chat-content-max-width, 1600px);
   width: 100%;
   margin: 0 auto;
   display: flex;
@@ -158,7 +158,7 @@
   height: 0;
   display: flex;
   justify-content: flex-end;
-  padding-right: max(0px, calc((100% - var(--dsh-chat-content-width)) / 2));
+  padding-right: var(--dsh-chat-side-padding, 10px);
   pointer-events: none;
 }
 

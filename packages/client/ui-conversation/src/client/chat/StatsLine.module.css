@@ -6,11 +6,11 @@
      an overlong line ends in … instead of a mid-glyph clip. */
   display: block;
   text-align: center;
-  max-width: var(--dsh-chat-content-width);
+  max-width: var(--dsh-chat-content-max-width, 1600px);
   width: 100%;
   margin: 0 auto;
   box-sizing: border-box;
-  padding: 4px calc(var(--dsh-composer-side-clearance) + 16px) 0px;
+  padding: 4px var(--dsh-chat-side-padding, 10px) 0px;
   font-size: 12px;
   line-height: 20px;
   color: var(--dsw-alias-label-tertiary);

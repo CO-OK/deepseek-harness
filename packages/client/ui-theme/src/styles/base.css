@@ -12,4 +12,17 @@
   --ds-transition-duration: 0.2s;
   --ds-transition-duration-fast: 0.1s;
   --ds-transition-duration-slow: 0.3s;
+
+  /* Conversation column geometry: how much horizontal padding sits between the
+   * center column's edge and the cards inside it. The chat transcript and the
+   * composer seat use this gap on both sides; the wider composer card uses the
+   * same gap on both sides, so `card = content + 2 * chat-side-padding` holds
+   * only when the chat transcript is widened to also take 2 * chat-side-padding
+   * (ConversationRoot sets --dsh-chat-content-width: 100% for that). The dock
+   * panels then size themselves to the input card minus their inner insets. */
+  --dsw-chat-side-padding: 10px;
+  /* Safety cap on the conversation column at extremely wide viewports so a
+   * single message line does not run end-to-end across a 4K display. The
+   * column is centered (margin: 0 auto) when this cap binds. */
+  --dsw-chat-content-max-width: 1600px;
 }

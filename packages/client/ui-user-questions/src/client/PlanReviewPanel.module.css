@@ -9,9 +9,9 @@
 .frame {
   display: flex;
   justify-content: center;
-  /* Sides = clearance + 16px: the card lands on the shared content width
-     (input card - 32) at every viewport. */
-  padding: 6px calc(var(--dsh-composer-side-clearance) + 16px) 10px;
+  /* Sides = chat side padding: the card lands on the shared content width
+     and lines up with the input card it replaces at every viewport. */
+  padding: 6px var(--dsh-chat-side-padding, 10px) 10px;
 }
 
 .card {
@@ -19,7 +19,7 @@
   overflow: hidden;
   flex-direction: column;
   width: 100%;
-  max-width: var(--dsh-chat-content-width);
+  max-width: var(--dsh-chat-content-max-width, 1600px);
   /* Composer seat sits in a fixed-height conversation column (overflow
      hidden): cap the card against the viewport and scroll the plan, so the
      strip and the decision row stay reachable on a long plan. */
