@@ -2977,8 +2977,10 @@ export function createApiProxy(ctx: Context, defaults: ApiProxyDefaults): ApiPro
         }
         try {
           // The carrier's signal follows the caller: a disconnect or timeout
-          // stops the backend's directory scan instead of outliving it.
-          return ok(request, await capability.list(request.payload.path, signal))
+          // stops the backend's directory scan instead of outliving it. The
+          // `includeFiles` flag rides the same payload: absent keeps the
+          // directory-only wire shape the existing browser roster expects.
+          return ok(request, await capability.list(request.payload.path, request.payload.includeFiles, signal))
         } catch (error: unknown) {
           // An abort is the caller's own timeout/disconnect, not a server
           // failure — same code pickDirectory and command.execute report.

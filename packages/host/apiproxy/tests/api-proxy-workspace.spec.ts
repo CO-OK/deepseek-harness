@@ -206,7 +206,7 @@ describe('host.listDirectory / host.createDirectory', () => {
   it('reports an aborted listing as cancelled, like the other signal-following RPCs', async () => {
     const { api } = await harness(undefined, {
       kind: 'browse',
-      list: (_path, signal) => new Promise((_resolve, reject) => {
+      list: (_path, _includeFiles, signal) => new Promise((_resolve, reject) => {
         signal?.addEventListener('abort', () => { reject(new Error('scan aborted')) }, { once: true })
       }),
       createDirectory: async () => '/never',

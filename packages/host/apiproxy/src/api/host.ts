@@ -13,6 +13,12 @@ export interface DirectoryEntry {
   path: string
   /** Hidden by the host platform's convention (dot-prefixed on POSIX); the client owns whether to show it. */
   hidden: boolean
+  /**
+   * Present and `true` when this row is a regular file (the host `listDirectory`
+   * only emits files when the request carries `includeFiles: true`; otherwise
+   * the field is absent and the client treats the row as a directory).
+   */
+  isFile?: boolean
 }
 
 /** host.listDirectory response value: one directory level plus its ancestry. */
@@ -66,10 +72,13 @@ export interface HostApi {
    * host account's home directory. Only served under the `browse` capability;
    * unreadable or missing targets fail with `directory-unreadable`. The
    * carrier's request signal follows the caller, stopping the backend's scan
-   * on disconnect or timeout.
+   * on disconnect or timeout. When `includeFiles: true` is set, regular files
+   * are returned alongside directories (each file row carries
+   * `DirectoryEntry.isFile === true`); absent or false keeps the directory-only
+   * wire shape the existing browser roster expects.
    */
   listDirectory(
-    request: RpcRequest<{ path?: string }>,
+    request: RpcRequest<{ path?: string; includeFiles?: boolean }>,
     signal: AbortSignal,
   ): Promise<RpcResponse<DirectoryListing>>
 

@@ -33,11 +33,25 @@ export const directoryEntrySchema = z.object({
   name: z.string(),
   path: z.string(),
   hidden: z.boolean(),
+  /**
+   * True when this entry is a regular file (the host `listDirectory` returns
+   * files only when the request carries `includeFiles: true`; absent means
+   * the backend only returned directories, and the client must treat the row
+   * as a directory).
+   */
+  isFile: z.boolean().optional(),
 }) satisfies z.ZodType<Wire<DirectoryEntry>>
 
 /** host.listDirectory request payload; an absent path lists the home directory. */
 export const hostListDirectoryRequestSchema = z.object({
   path: z.string().optional(),
+  /**
+   * When true, regular files are returned alongside directories. Symlinks
+   * to files are returned as files; symlinks to directories are still
+   * returned as directories. Default false keeps the existing client roster
+   * (which only knows about directory rows) wire-compatible.
+   */
+  includeFiles: z.boolean().optional(),
 }) satisfies z.ZodType<Wire<RequestPayload<'host.listDirectory'>>>
 
 /** host.listDirectory response value. */

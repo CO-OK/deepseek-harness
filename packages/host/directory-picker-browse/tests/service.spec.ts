@@ -88,22 +88,22 @@ describe('BrowseDirectoryPicker', () => {
     gone.abort(new Error('caller left'))
     // The abort surfaces as-is, not dressed as an unreadable directory —
     // and rejects even before any level row is read.
-    await expect(capability.list(root, gone.signal)).rejects.toThrow('caller left')
+    await expect(capability.list(root, undefined, gone.signal)).rejects.toThrow('caller left')
     // The abandoned open that still succeeds is closed, not leaked.
     await new Promise(resolve => setTimeout(resolve, 10))
     // Aborted against a missing target: the abandoned open rejects on its
     // own and there is nothing to close.
-    await expect(capability.list(join(root, 'no-such-dir'), gone.signal)).rejects.toThrow('caller left')
+    await expect(capability.list(join(root, 'no-such-dir'), undefined, gone.signal)).rejects.toThrow('caller left')
     await new Promise(resolve => setTimeout(resolve, 10))
     // A live signal leaves a normal listing untouched — the reads and the
     // symlink probes race it without ever losing.
     const live = new AbortController()
-    const complete = await capability.list(root, live.signal)
+    const complete = await capability.list(root, undefined, live.signal)
     expect(complete.truncated).toBe(false)
     expect(complete.entries.map(entry => entry.name)).toContain('linked')
     // A live signal changes nothing about ordinary failures.
     const missing = join(root, 'no-such-dir')
-    const failure = await capability.list(missing, live.signal).catch((error: unknown) => error)
+    const failure = await capability.list(missing, undefined, live.signal).catch((error: unknown) => error)
     expect(failure).toBeInstanceOf(DirectoryPickerError)
     expect((failure as DirectoryPickerError).code).toBe('directory-unreadable')
   })
@@ -227,5 +227,26 @@ describe('BrowseDirectoryPicker', () => {
     // Missing parent is a real failure, not a level to invent.
     const missingParent = await capability.createDirectory(join(root, 'no-such-dir'), 'child').catch((error: unknown) => error)
     expect((missingParent as DirectoryPickerError).code).toBe('directory-create-failed')
+  })
+
+  it('omits files by default and labels them isFile when includeFiles is true', async () => {
+    // The default path: only directories surface; files (and broken / cyclic
+    // symlinks) are silently dropped. Every row is a directory, so isFile is
+    // absent on the wire. Earlier tests leave a "fresh" sibling from
+    // createDirectory, so the assertion reads it through the included set
+    // rather than fixing the order.
+    const defaultListing = await capability.list(root)
+    const defaultDirs = new Set(['.hidden-dir', 'fresh', 'linked', 'projects'])
+    expect(defaultListing.entries.every(entry => defaultDirs.has(entry.name))).toBe(true)
+    expect(defaultListing.entries.every(entry => entry.isFile === undefined)).toBe(true)
+
+    // includeFiles=true keeps directories and adds regular files. Each file
+    // row is tagged isFile=true; directory rows leave the field absent.
+    const withFiles = await capability.list(root, true)
+    const byName = new Map(withFiles.entries.map(entry => [entry.name, entry]))
+    expect(byName.get('notes.txt')).toMatchObject({ name: 'notes.txt', hidden: false, isFile: true })
+    expect(byName.get('projects')).toMatchObject({ name: 'projects', hidden: false })
+    expect(byName.get('projects')?.isFile).toBeUndefined()
+    expect(byName.get('.hidden-dir')?.isFile).toBeUndefined()
   })
 })

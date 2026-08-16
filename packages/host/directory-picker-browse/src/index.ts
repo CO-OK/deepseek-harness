@@ -151,11 +151,16 @@ function messageOf(error: unknown): string {
 
 /**
  * One listing row for a dirent, following symlinks to directories; null for
- * non-directories and broken/cyclic links (skipped silently — the browser
- * shows what can be entered, and a broken link cannot).
+ * non-directories when `includeFiles` is false, and null for broken or
+ * cyclic links in any case (skipped silently — the browser shows what can
+ * be entered, and a broken link cannot). With `includeFiles: true`, regular
+ * files AND symlinks that resolve to regular files are returned as file
+ * rows carrying `isFile: true`; symlinks that resolve to directories still
+ * flow through the directory branch with `isFile` absent.
  */
 async function directoryRow(
-  parent: string, name: string, isDirectory: boolean, isSymbolicLink: boolean, signal: AbortSignal | undefined,
+  parent: string, name: string, isDirectory: boolean, isSymbolicLink: boolean,
+  includeFiles: boolean, signal: AbortSignal | undefined,
 ): Promise<DirectoryEntry | null> {
   const path = join(parent, name)
   let enterable = isDirectory
@@ -171,10 +176,12 @@ async function directoryRow(
       return null
     }
   }
-  if (!enterable) return null
+  if (!enterable && !includeFiles) return null
   // POSIX hidden convention; Windows' hidden attribute is not exposed by
   // dirents (Known Limitations). The client owns whether hidden rows show.
-  return { name, path, hidden: name.startsWith('.') }
+  const entry: DirectoryEntry = { name, path, hidden: name.startsWith('.') }
+  if (!enterable) entry.isFile = true
+  return entry
 }
 
 /** Validated plugin configuration. */
@@ -198,7 +205,7 @@ export default class BrowseDirectoryPicker extends DirectoryPicker {
 
   private readonly browseCapability: DirectoryPickerCapability = {
     kind: 'browse',
-    list: (path, signal) => this.list(path, signal),
+    list: (path, includeFiles, signal) => this.list(path, includeFiles, signal),
     createDirectory: (path, name) => this.createDirectory(path, name),
   }
 
@@ -214,7 +221,7 @@ export default class BrowseDirectoryPicker extends DirectoryPicker {
     return this.browseCapability
   }
 
-  private async list(path?: string, signal?: AbortSignal): Promise<DirectoryListing> {
+  private async list(path?: string, includeFiles?: boolean, signal?: AbortSignal): Promise<DirectoryListing> {
     const home = homedir()
     // The seam contract takes fully qualified paths only; resolve() would
     // silently rebase a relative or empty wire value under the host process
@@ -254,9 +261,11 @@ export default class BrowseDirectoryPicker extends DirectoryPicker {
         for (;;) {
           const dirent = await raceAbort(level.read(), signal)
           if (dirent === null) break
-          // Only rows a browser could enter contend for the window; dirent
-          // says "directory" outright, a symlink needs the later stat probe.
-          if (!dirent.isDirectory() && !dirent.isSymbolicLink()) continue
+          // Directories and symlinks (to anything) contend for the window
+          // unconditionally; plain files only when the caller asked for
+          // them. A symlink still needs the later stat probe to know which
+          // branch it falls into.
+          if (!dirent.isDirectory() && !dirent.isSymbolicLink() && !includeFiles) continue
           const candidate = { name: dirent.name, isDirectory: dirent.isDirectory(), isSymbolicLink: dirent.isSymbolicLink() }
           if (boundedInsert(window, candidate, keep)) evicted = true
         }
@@ -285,7 +294,7 @@ export default class BrowseDirectoryPicker extends DirectoryPicker {
       // A caller that departed between reads and probes stops before the
       // next probe (each probe's own await is raced inside directoryRow).
       signal?.throwIfAborted()
-      const row = await directoryRow(target, candidate.name, candidate.isDirectory, candidate.isSymbolicLink, signal)
+      const row = await directoryRow(target, candidate.name, candidate.isDirectory, candidate.isSymbolicLink, includeFiles === true, signal)
       if (row === null) continue
       if (entries.length === this.config.maxEntries) {
         truncated = true

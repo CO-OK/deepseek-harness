@@ -112,15 +112,18 @@ export class TestWorkspaces implements IWorkspaces {
    * Browse listing (recorded). The default serves an empty home level; stub
    * to shape a tree.
    * @param path - absolute directory to list; absent lists the home level.
+   * @param includeFiles - when true, regular files are returned alongside
+   * directories (the production face passes the flag through to the host).
+   * @param signal - aborts the wire request when the caller supersedes it.
    * @returns the level's listing.
    */
-  async listDirectory(path?: string, signal?: AbortSignal): Promise<DirectoryListing> {
+  async listDirectory(path?: string, includeFiles?: boolean, signal?: AbortSignal): Promise<DirectoryListing> {
     // The signal is recorded and forwarded like the production face passes
     // it to the wire, so cancellation integration tests can observe or
     // reject on a superseded scan.
-    this.calls.push({ method: 'listDirectory', args: [path, signal] })
+    this.calls.push({ method: 'listDirectory', args: [path, includeFiles, signal] })
     const stub = this.stubs.get('listDirectory')
-    if (stub !== undefined) return await (stub(path, signal) as Promise<DirectoryListing>)
+    if (stub !== undefined) return await (stub(path, includeFiles, signal) as Promise<DirectoryListing>)
     // The chain runs root-to-target inclusive, per the DirectoryListing
     // contract — a bare root crumb would mislabel the level in browsers
     // driven by this double.

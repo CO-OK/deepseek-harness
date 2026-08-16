@@ -32,6 +32,12 @@ export interface DirectoryEntry {
   path: string
   /** Hidden by the host platform's convention (dot-prefixed on POSIX); the client owns whether to show it. */
   hidden: boolean
+  /**
+   * Present and `true` when this row is a regular file (the host `listDirectory`
+   * only emits files when the request carries `includeFiles: true`; otherwise
+   * the field is absent and the client treats the row as a directory).
+   */
+  isFile?: boolean
 }
 
 /** One directory level plus its ancestry, as a browse backend reports it. */
@@ -65,6 +71,12 @@ export interface DirectoryPickerBrowseCapability {
   /**
    * List one directory level.
    * @param path - absolute directory to list; absent lists the home directory.
+   * @param includeFiles - when true, regular files are returned alongside
+   * directories (each file row carries `DirectoryEntry.isFile === true`).
+   * Absent or false keeps the directory-only listing the in-app browser
+   * renders; the host `listDirectory` RPC exposes the same flag so a client
+   * driving a `@file` mention source can share the listing backend without
+   * a second seam.
    * @param signal - caller lifetime; abort stops the scan (a stalled network
    * directory must not outlive a disconnected caller) and rejects with the
    * abort reason.
@@ -74,7 +86,7 @@ export interface DirectoryPickerBrowseCapability {
    * qualified (a wire value must never resolve against the host cwd or, on
    * Windows, its current drive) or cannot be listed.
    */
-  list(path?: string, signal?: AbortSignal): Promise<DirectoryListing>
+  list(path?: string, includeFiles?: boolean, signal?: AbortSignal): Promise<DirectoryListing>
   /**
    * Create one child directory under an existing parent.
    * @param path - absolute existing parent directory.
