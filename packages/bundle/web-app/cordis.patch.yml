@@ -233,6 +233,13 @@
     - id: ui-subagent
       name: '@deepseek-ai/dsh-client-ui-subagent'
 
+    # Web composer '@' file mention source: lists the current session's
+    # workspace root (files and directories) and inserts a chip whose model
+    # form is the literal '@<path>' text. Sits beside ui-subagent as a
+    # sibling reference source.
+    - id: ui-file-mention
+      name: '@deepseek-ai/dsh-client-ui-file-mention'
+
     # Background jobs: the session-header list over the jobsBySession mirror.
     - id: ui-jobs
       name: '@deepseek-ai/dsh-client-ui-jobs'
