@@ -1,0 +1,60 @@
+packages/host/directory-picker-browse/tests/service.spec.ts
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 91,96,101,106,231-250
+  s_9fbed69faf6e30::t_fd2ab642a640e2 251
+docs/subsystems/workspace.zh.md
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 150
+packages/host/apiproxy/tests/api-proxy-workspace.spec.ts
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 209
+docs/config-catalog.md
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 770
+packages/client/runtime/src/client/contract/workspaces.ts
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 45-49,53
+packages/client/runtime/src/client/workspaces/service.ts
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 220-224,228-232
+docs/config-catalog.i18n.yaml
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 5
+.agents/notes/implemented/feature/2026-08-14-host-listdirectory-includes-files.i18n.yaml
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 1-6
+.agents/notes/implemented/feature/2026-08-14-host-listdirectory-includes-files.zh.md
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 1-50
+packages/client/ui-directory-picker-browse/src/client/index.ts
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 76
+packages/host/apiproxy/src/api/host.schema.ts
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 36-42,48-54
+packages/host/apiproxy/src/api/host.ts
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 16-21,75-78,81
+packages/host/directory-picker-browse/src/index.ts
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 154-159,162-163,179,182-184,208,224,264-268,297
+docs/subsystems/workspace.md
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 150
+packages/test-support/client-runtime/src/workspaces.ts
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 115-117,120,124,126
+packages/test-support/client-runtime/tests/runtime.client.spec.tsx
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 389-390,399,401
+packages/host/apiproxy/src/api-proxy.ts
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 2980-2983
+packages/host/directory-picker/src/index.ts
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 35-40,74-79,89
+docs/subsystems/workspace.i18n.yaml
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 5-6
+packages/extensions/tool-cordis/src/api-catalog.ts
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 2934
+.agents/notes/implemented/feature/2026-08-14-host-listdirectory-includes-files.md
+  s_9fbed69faf6e30::t_3d1fe4c7837ec6 1-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "cf3cf6f4251d39da11e8cfc043ab7e7b6217417e",
+  "prompts": {},
+  "sessions": {
+    "s_9fbed69faf6e30": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a0b8e3c2-4442-434f-9e6b-2f9f14b75526",
+        "model": "MiniMax-M3"
+      },
+      "human_author": "quanwei1 <quanwei1@xiaohongshu.com>"
+    }
+  }
+}
