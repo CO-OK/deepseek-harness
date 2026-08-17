@@ -1,0 +1,1106 @@
+.agents/notes/implemented/bug-fix/2026-08-12-fix-pwsh-terminal-overlay-dup.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-55
+docs/subsystems/llm-streaming.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 162-182,202-203,239,293-294,324-329
+  s_fed0d8d8c69b12::t_20c7c519f4fe76 160-161
+packages/attachment/attachment/src/error.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 3-28,40,47,53-65
+  s_fed0d8d8c69b12::t_f73ce179342275 66
+packages/client/ui-conversation/tests/safari.client.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-131
+packages/host/directory-picker-auto/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/jobs/jobs-local/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-settings-plugins/tests/section.client.spec.tsx
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 25,63-69,72-76,166,169-177,180-181,183
+packages/examples/jsonrpc-demo/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+docs/cookbook/adding-a-settings-card.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-100
+.agents/notes/implemented/bug-fix/2026-08-04-large-history-pagination-call-stack.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-27
+apps/web/tests/snapshots/agent-preset-selection/menu.expected.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5
+examples/acp-agent/product-subagent-both.cordis.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-2,19,26
+packages/session/session-telemetry-otel/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+scripts/release/families.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 16-30,35-56,145-156,158,160,162-164,166-173,176-219,221,225,227-242,244,248,251-252,254-258,260
+packages/acp/acp/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4,39,42,48
+packages/shell/tool-pwsh/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+examples/acp-agent/tests/snapshots/code-mode-read-image/stdout.expected.jsonl
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-4
+packages/attachment/attachment/README.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5,7
+apps/cli/config/agent-presets/standard/agent.cordis.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 200-202,209,218
+packages/subagent/subagent-codex/README.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/api/gateway/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/locale/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/shell/bash-sandbox/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/shell/tool-bash-persistent/README.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+.agents/notes/implemented/bug-fix/2026-08-15-max-token-replay-state-alignment.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-33
+packages/core/agent-loop/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+docs/architecture.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/llm/llm-deepseek/src/serialize.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 17,22,26-28,49
+.agents/notes/implemented/feature/2026-07-20-code-mode-typed-tool-returns.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 17,52,76,82,96-99,114
+packages/mcp/mcp-client/tests/fixture-server.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 49
+packages/session-query/session-query/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+scripts/release/process.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 42-74
+  s_fed0d8d8c69b12::t_ee23cbbf45e067 41
+examples/headless-agent/tests/headless.snapshot.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 544,559
+packages/spill/spill/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/bug-fix/2026-08-15-max-token-replay-state-alignment.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-6
+packages/api/remotes/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-subagent/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/acp/acp/README.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/core/agent/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/shell/tool-bash-persistent/README.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 36,49
+.agents/notes/implemented/architecture/2026-07-30-config-plane-boundaries.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 9-10
+.agents/notes/implemented/process/2026-08-08-native-windows-pull-request-ci.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+scripts/release/verify.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 12-38,84-93,103-107
+packages/client/ui-primitives/src/useDismissOnOutsidePointer.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-29
+packages/host/directory-picker-native/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-settings-plugins/README.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+.agents/notes/implemented/bug-fix/2026-08-12-fix-pwsh-terminal-overlay-dup.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-6
+scripts/smoke-python-runtime.py
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 67,70-78,180-181,487-488,500,560,564-565,591-595,637-639,813-885,1012-1021,1023,1025-1026,1030,1032-1033,1036,1040,1050
+packages/terminal/terminal-bash/tests/local.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 140-159
+docs/subsystems/llm-streaming.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/bundle/base/README.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5
+packages/core/tools/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+THIRD_PARTY_NOTICES.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 96
+.agents/notes/implemented/process/2026-08-10-npm-release-sequences.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 83-90,99,101
+packages/web/web/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/host/apiproxy/tests/api-proxy-models.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 12,144,154-159
+apps/cli/tests/web-agent-presets.e2e.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 131-140,502-507
+packages/client/ui-trajectory/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/testing/2026-08-13-python-minimal-model-visible-snapshot.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-33
+packages/llm/llm-deepseek/tests/adapter.e2e.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 15,98,113
+.agents/notes/implemented/architecture/2026-07-24-adapter-owned-reasoning-effort-capabilities.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/extensions/ui-cordis/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/acp/acp/tests/harness.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4,15-17,27-30,40-54,80-122,159,180-181,183,186,205
+.agents/notes/implemented/bug-fix/2026-08-15-max-token-replay-state-alignment.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-33
+packages/attachment/attachment/README.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5,7
+packages/llm/llm-deepseek/src/adapter.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 96,101,208-212
+packages/client/ui-slots/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/session/session-telemetry/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+patches/node-pty@1.2.0-beta.15.patch
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-32
+docs/tool-catalog.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/core/tools/README.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/mcp/mcp-client/README.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 68,78-79,101,105,116
+packages/settings/settings-file/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/plan/plan-mode/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+examples/acp-agent/tests/snapshots/max-tokens-continue/input.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-8
+packages/shell/tool-bash-persistent/README.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 36,49
+examples/acp-agent/code-mode-image.cordis.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-29
+packages/client/ui-conversation/README.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+docs/user/guide/index.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5,9,23
+docs/config-catalog.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 34,864,2375
+packages/client/ui-message-feedback/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/acp/acp/tests/content.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-236
+packages/host/directory-picker-browse/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/llm/llm-pi-ai/src/replay.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 12,15-16,21-22,24,31-35,66-68,72-73,75,82-84,109,111-117,119,121,124-128,137-140,181-182,213-217,219,226-231,233-234,237,239-248
+packages/llm/llm-deepseek/src/types.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 20-21
+packages/subagent/subagent-claude-code/README.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 34-36,45-50,56,82,86,90,94,103
+packages/test-support/acp-snapshot/README.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 64
+examples/acp-agent/product-subagent-codex.cordis.snapshot.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 28
+packages/llm/llm-deepseek/tests/adapter.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 144,150,177,674,683,695,721,735
+packages/shell/bash-local/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/bug-fix/2026-08-13-safari-textarea-soft-wrap-reflow.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-47
+.agents/notes/implemented/process/2026-08-10-npm-release-sequences.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 83-90,99,101
+packages/core/tools/README.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 118,123,180
+packages/client/ui-settings-plugins/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/terminal/terminal-bash/README.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 11
+packages/subagent/subagent-codex/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-settings-plugin-inventory/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-settings-general/src/client/SettingsRoot.module.css
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 3,7,13-16
+packages/workspace/workspace/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/subagent/subagent-codex/tests/loader-composition.e2e.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 18,47,50
+scripts/install-lefthook.mjs
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 26
+packages/session/session-checkpoint-policy/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/session/session-persistence/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/storage/storage/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/testing/2026-08-13-python-minimal-model-visible-snapshot.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-33
+packages/client/ui-user-questions/src/client/QuestionComposer.tsx
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1,4-6,79-85,202-205,213,215-220,222,225-227,229,232-361
+scripts/release/pack.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 48
+packages/boot/app-boot/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/host/apiproxy/src/api-proxy.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 33,144-148,150,156-158,269-274,1913-1915,1946-1947,3207
+packages/session-query/session-log-export/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+examples/acp-agent/tests/snapshots/both-mode-turn/system-prompt.expected.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 33
+packages/host/apiproxy/README.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 61
+packages/llm/llm/src/types.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 284-303,322-323
+  s_fed0d8d8c69b12::t_2d0f2b3edf511a 283
+scripts/doc-budgets.manifest.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 2
+packages/web/web-search-deepseek/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/extensions/cordis-client-runner/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+docs/module-graph.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 640,642,874,1528,1567
+packages/client/ui-workspace/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/spill/spill-policy/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-conversation/README.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 9
+packages/context/session-reference/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+docs/testing.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 49
+packages/fs/fs/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/fs/tool-fs/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/mcp/mcp-client/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4,35,49-50
+packages/skill/skill/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+scripts/run-gates.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 104-132
+packages/context/agent-instructions/tests/agent-instructions.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 262
+packages/session-query/session-query-sqlite/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+apps/cli/config/agent-presets/code/agent.cordis.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 201-203,210,219
+packages/llm/llm-pi-ai/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+examples/acp-agent/tests/acp.snapshot.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 35,216-222,359-365,558-567
+.agents/notes/implemented/feature/2026-08-04-claude-code-and-codex-subagent-backends.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 15,17,20-23,28,30-33,63,87,91,93
+packages/core/tools/tests/code-mode.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1090-1156
+packages/goal/goal-round-driver/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/subagent/subagent-codex/README.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 30-32,41-46,52,76,80,84,88,96
+.agents/notes/implemented/bug-fix/2026-08-13-safari-textarea-soft-wrap-reflow.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-6
+packages/core/tools/src/ts-types.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 257
+packages/sdk/client/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/acp/acp/src/codec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 6
+.agents/notes/implemented/bug-fix/2026-08-15-persistent-bash-keeps-controlled-prompt.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-6
+packages/acp/acp/tests/codec.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 3
+packages/client/ui-directory-picker-browse/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/feature/2026-08-04-claude-code-and-codex-subagent-backends.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 15,17,20-23,28,30-33,63,87,91,93
+packages/context/agent-instructions/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/interaction/user-approval/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/llm/llm-pi-ai/tests/loader-composition.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 19,26-34,125-243
+packages/llm/llm-deepseek/README.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 20,44,46
+packages/shell/tool-bash-persistent/tests/tools.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 103,328,341,436,445-446
+.agents/notes/implemented/bug-fix/2026-08-12-fix-pwsh-terminal-overlay-dup.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-55
+packages/mcp/mcp-client/tests/mcp-client.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-9,12,71-143,444-445,448-451,458-465,467-480,485-766,782,933,942-945,948,957-960,963,966,972-986,998,1010-1013,1025-1028,1040,1052,1090-1093
+packages/workflow/workflow/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/code-runtime/code-runtime-worker-thread/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/context/tmux-context/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+apps/cli/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/examples/agent-spine-demo/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/hooks/hook-protocol/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/llm/llm-pi-ai/README.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 141,143
+packages/core/session/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/session/session-projection-cache/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/architecture/2026-07-24-adapter-owned-reasoning-effort-capabilities.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 17
+packages/shell/shell-env/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/core/system-prompt/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+examples/acp-agent/tests/fixtures/subagent/subagent-codex/cordis.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1,20
+package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 3,98,129
+packages/util/atomic-write/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/fs/tool-fs-search/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/hooks/hooks-codex/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+docs/cookbook/adding-a-settings-card.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-6
+packages/extensions/ui-cordis/src/client/CordisPanel.tsx
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 3,7,122-140,442-444,480
+examples/acp-agent/tests/snapshots/code-mode-read-image/session.jsonl
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-33
+packages/llm/llm-deepseek/src/index.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 70,95
+apps/web/tests/snapshots/question-composer/ui.expected.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4-5
+packages/skill/tool-skill/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/subprocess/subprocess-local/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4,45
+packages/client/ui-conversation/src/client/skeleton/InputBar.tsx
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 9,34,110-111,160-171,361
+packages/extensions/ui-cordis/src/client/CordisPanel.module.css
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 9,23-26,38,81-82,92,94-95,115,119,139,161,253
+packages/terminal/tool-terminal/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/lsp/lsp/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/code-runtime/code-runtime/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/feature/2026-08-10-web-plugin-configuration.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 7-8
+packages/feedback/command-feedback/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+examples/acp-agent/tests/snapshots/max-tokens-continue/stdout.expected.jsonl
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-6
+examples/acp-agent/tests/snapshots/inline-image-prompt/session.jsonl
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-17
+packages/client/ui-sidebar/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/testing/2026-08-13-python-minimal-model-visible-snapshot.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-6
+packages/e2b/fs-e2b/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/test-support/loader-smoke/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+docs/subsystems/attachment.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 98-106,124
+  s_fed0d8d8c69b12::t_18d4fe8a9e8c2a 97
+docs/cookbook/adding-a-settings-card.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-100
+packages/test-support/acp-snapshot/README.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 64
+.agents/notes/implemented/bug-fix/2026-08-15-persistent-bash-keeps-controlled-prompt.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-35
+packages/core/scope/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/util/native-command/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/shell/tool-bash/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/mcp/mcp-client/src/tools.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 16,21-24,60-70,161-171,205-217,231-273,286,305,309,348,354-485,498-502,504-526,532,535-543,546,549,552,555-558
+packages/typert/generator/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/examples/acp-demo/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/storage/storage-domain/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+examples/acp-agent/tests/snapshots/read-image/stdout.expected.jsonl
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1
+pnpm-workspace.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 72
+packages/shell/pwsh-sandbox/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/subagent/subagent-claude-code/README.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 34-36,45-50,56,82,86,90,94,103
+packages/client/web/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+scripts/install-lefthook.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 26-28,187,214
+packages/web/web-search-exa/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-agent-preset/tests/settings-store.client.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 70-71
+.agents/notes/implemented/architecture/2026-08-12-plugin-owned-settings-surface.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-6
+packages/session/session-persistence-sqlite/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/llm/llm/src/assembler.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 13,41,128-149,157,170-176
+.agents/notes/implemented/architecture/2026-07-14-provider-routed-llm-adapters.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 43,45
+packages/attachment/attachment/README.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/client/ui-settings-plugins/src/client/slot-contract.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 2-5,7-14,19
+packages/llm/llm-pi-ai/src/adapter.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 79-83,315-317,319-320
+packages/acp/acp/tests/turns.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1,44-55,57-59,62-64,68-137,262-402
+  s_fed0d8d8c69b12::t_35f81b5d759627 403
+packages/client/ui-tool/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/llm/llm-retry/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/e2b/subprocess-e2b/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/acp/acp/src/index.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-7,40-41,90-92,96-99,103-112,129,147-152,154-155,165-221,227-233,235,238-244,249,263-265,290,293-294,298,301,329,341-357,359-362,364-383,385-387,391-394,396-421,428-437,460-465,469-477
+packages/subagent/subagent/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/llm/llm/tests/assembler.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 121-199
+examples/acp-agent/tests/snapshots/code-mode-turn/tool-schemas.expected.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5
+packages/llm/llm/README.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+scripts/ci-workflow.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 75-77,348
+packages/util/brand/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/interaction/permission-presets/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-conversation/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+examples/acp-agent/code-mode-image.cordis.snapshot.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-42
+packages/llm/llm-pi-ai/src/context.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 87,99,128-129,132-136,142,145-157,160-164,180
+.agents/notes/implemented/bug-fix/2026-07-31-composer-text-layers-share-one-scrollport.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 27-28
+.agents/notes/implemented/feature/2026-07-20-code-mode-typed-tool-returns.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+scripts/coverage-exempt.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 41
+packages/llm/llm/README.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 56
+scripts/build-exe-for-python-sdk.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 14,413-414,422-429,431
+.github/workflows/build-exe-for-python-sdk.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 197
+packages/session-query/session-query/src/corpus.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5,277
+packages/test-support/acp-snapshot/src/harness.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 28,73,427-430
+  s_fed0d8d8c69b12::t_ec8f154e17f0f2 431-432
+packages/terminal/terminal-bash/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.github/workflows/docs-pages.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 26-28
+packages/hooks/hooks-claude-code/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/attachment/attachment-local/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+AGENTS.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 126
+packages/test-support/client-runtime/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/acp/acp/tests/dispose.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4,30-57
+  s_fed0d8d8c69b12::t_71c08ce9383022 58-60
+packages/shell/tool-bash-persistent/src/index.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 10,84-85,99,114,125,235-236,238,333-337
+packages/context/time-context/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+docs/tool-catalog.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 125
+packages/shell/shell/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/web-react/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+apps/web/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/acp/acp/tests/edges.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 57-101
+packages/test-support/llm-replay/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+scripts/build-exe-for-python-sdk-native-pty.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-23
+packages/subagent/subagent-in-process-driver/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/feature/2026-08-10-web-plugin-configuration.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+python/development.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 30-38
+packages/client/ui-user-questions/src/client/QuestionComposer.module.css
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 42-63
+packages/session/session-title-llm/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/workflow/tool-workflow/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/preset/persona/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/subagent/tool-subagent/tests/tool-subagent.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 88-92,821,833,894,942-983,1015-1016
+docs/module-graph.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 642,644,876,1530,1569
+packages/lsp/tool-lsp/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/subagent/tool-subagent/src/index.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 116-118,362
+packages/llm/llm-deepseek/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+docs/subsystems/attachment.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/fs/fs-observation-policy/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/host/apiproxy/README.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/extensions/cordis-client-runner/src/client/slot-catalog.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1271,1277,1280,1291,1296-1298,1301-1302
+packages/host/frontend-static/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/subagent/subagent-dsh-sdk/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/compaction/command-compact/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/bundle/headless/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-input-trigger/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+python/development.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+scripts/snapshots/python-sdk-single-exe/minimal/model-visible.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-430
+packages/llm/llm-deepseek/README.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/client/ui-conversation/README.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 9
+.agents/notes/implemented/testing/2026-08-12-required-python-runtime-pull-request-ci.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 13,17
+packages/sdk/server/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/simplification/2026-07-23-acp-automation-only-protocol.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 11,17,19-21,29,35,49-54,59
+packages/client/ui-settings-plugins/src/client/index.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 31,36-37,75-95,151-152,158,164,170
+packages/client/ui-conversation/src/client/skeleton/safari.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-42
+packages/client/ui-agent-preset/src/client/locales.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 40
+packages/jobs/jobs/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+examples/acp-agent/cordis.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 126-127
+packages/llm/llm-deepseek/tests/serialize.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 206,208,212
+packages/compaction/compaction-tool-result-pruner/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/bug-fix/2026-07-31-composer-text-layers-share-one-scrollport.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/client/ui-permission-presets/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+scripts/release/families.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 60,77-161
+  s_fed0d8d8c69b12::t_7775301f556a3a 162
+packages/client/ui-theme/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+examples/acp-agent/tests/snapshots/code-mode-read-image/input.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-14
+packages/client/ui-conversation/tests/input-bar.client.spec.tsx
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 827-936
+packages/terminal/terminal-bash/README.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 11
+scripts/type-equiv.manifest.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 356-358
+  s_fed0d8d8c69b12::t_be13f6e3568b7d 354-355
+packages/acp/acp/src/content.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-238
+packages/subagent/subagent-claude-code/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/goal/goal/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/feature/2026-07-22-web-multimodal-image-input-and-durable-attachments.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 19,117,131,151,157,160-162,168,198-209,216
+.agents/notes/implemented/feature/2026-08-11-collapsible-ask-user-question-card.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-6
+packages/preset/agent-presets/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-jobs/src/client/JobListAction.tsx
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 3,104
+.agents/notes/implemented/bug-fix/2026-08-15-persistent-bash-keeps-controlled-prompt.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-35
+packages/bundle/base/README.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/lsp/lsp-stdio/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/web/web-search-perplexity/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/shell/tool-bash-persistent/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/test-support/agent-loop-testkit/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+scripts/verify-optional-dependency-imports.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-130
+.agents/notes/implemented/architecture/2026-07-14-provider-routed-llm-adapters.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 43,45
+packages/client/ui-user-questions/tests/user-questions-composer.client.spec.tsx
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 309-347
+.agents/notes/implemented/architecture/2026-08-10-product-subagent-providers-in-shared-host.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/attachment/attachment/tests/index.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-109
+packages/fs/fs-local/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/feature/2026-08-11-collapsible-ask-user-question-card.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-32
+packages/client/ui-user-questions/src/client/locales.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 9-10,31-32
+packages/sandbox/sandbox-policy/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/session/session-stats/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/attachment/attachment/src/index.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4,13-14,47-74
+  s_fed0d8d8c69b12::t_980f2c1076d202 75
+packages/client/ui-settings-plugins/src/invariant.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 19-20
+packages/llm/llm/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-workflow-run/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/test-support/acp-snapshot/tests/harness.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 410-427,1118
+docs/subsystems/attachment.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 98-106,124
+  s_fed0d8d8c69b12::t_87b23fbeba832f 97
+packages/client/modules/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/fs/tool-str-replace-editor/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/workflow/tool-ralph/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/feature/2026-08-04-claude-code-and-codex-subagent-backends.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/client/ui-plan/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/interaction/commands/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/e2b/e2b/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/test-support/acp-snapshot/README.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/session/session-title-first-prompt-llm/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/session-query/tool-session-query/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-user-questions/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/feature/2026-07-07-mcp-client-plugin.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 144-148,192-203,208-210,221
+packages/test-support/acp-snapshot/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/subagent/tool-subagent-report/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/feature/2026-08-10-web-plugin-configuration.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 7-8
+packages/subagent/subagent-claude-code/tests/loader-composition.e2e.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 18,60,65,69
+packages/interaction/tool-ask-user/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/llm/llm-pi-ai/src/index.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 204-209
+packages/session/session-projection/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/architecture/2026-08-12-plugin-owned-settings-surface.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-61
+packages/spill/spill-local/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+examples/headless-agent/cordis.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 123-124
+packages/workflow/workflow-worker-thread/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+scripts/build-exe-for-python-sdk-native-pty.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-49
+packages/session/session-title/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-agent-preset/src/client/settings-store.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 219
+packages/schedule/schedule/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/shell/tool-bash-persistent/tests/loader-composition.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 87-90,160-164
+  s_fed0d8d8c69b12::t_e5cdc37ab41564 165
+.agents/notes/implemented/feature/2026-07-22-web-multimodal-image-input-and-durable-attachments.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+.agents/notes/implemented/process/2026-08-08-native-windows-pull-request-ci.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 17,21
+scripts/project-doc-site.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 22-31,413
+examples/acp-agent/tests/snapshots/code-mode-turn/system-prompt.expected.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 35
+.agents/notes/implemented/simplification/2026-07-23-acp-automation-only-protocol.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+examples/acp-agent/tests/snapshots/inline-image-prompt/input.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-28
+.agents/notes/implemented/bug-fix/2026-07-31-composer-text-layers-share-one-scrollport.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 27-28
+docs/tool-catalog.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 123
+docs/module-graph.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/typert/registry/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+scripts/project-doc-site.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 10,94-101
+  s_fed0d8d8c69b12::t_8a07c4c73ad0d9 102-103
+packages/storage/storage-json/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/sandbox/sandbox-windows-acl/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/bundle/base/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/boot/cmdline/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/compaction/compaction-basic/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/subagent/subagent-fork-in-process/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/typert/protocol/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/sandbox/sandbox/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/session/session-title-all-prompts-llm/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/interaction/user-questions/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/skill/skill-filesystem/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-settings-plugins/tests/apply.client.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 12,19-23,29-43,51,56,85,89,112-113,121-171
+  s_fed0d8d8c69b12::t_7614d372de9cd7 172
+python/development.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 30-38
+apps/cli/config/agent-presets/cordis/skills/editing-cordis-compositions/SKILL.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 126,137,146,150
+examples/acp-agent/tests/fixtures/subagent/subagent-claude-code/driver.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 56-59,65
+examples/acp-agent/tests/snapshots/inline-image-prompt/stdout.expected.jsonl
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-4
+.agents/notes/implemented/process/2026-08-10-npm-release-sequences.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/core/agent-tool-presentation/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-directory-picker-native/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/feature/2026-07-07-mcp-client-plugin.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+.agents/notes/implemented/architecture/2026-07-14-provider-routed-llm-adapters.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/llm/token-meter/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/architecture/2026-08-10-product-subagent-providers-in-shared-host.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 15,17,21,25,29,39,41
+apps/web/tests/snapshots/steering/mid-steer.expected.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 35-36
+packages/util/launch-environment/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/compaction/compaction/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/sdk/protocol/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+examples/acp-agent/product-subagent-both.cordis.snapshot.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 30,37
+packages/util/timeout/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/identity/anonymous-user-id/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+docs/architecture.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 129
+.agents/notes/implemented/process/2026-08-08-native-windows-pull-request-ci.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 17,21
+scripts/release/publish.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 21,105,139-143,146-147,160,168,172-175
+scripts/run-gates.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 252-254,488-490,503-509,512,519,529,584-586
+.agents/notes/implemented/architecture/2026-08-10-product-subagent-providers-in-shared-host.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 15,17,21,25,29,39,41
+packages/client/ui-primitives/src/index.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 16
+docs/testing.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 49
+packages/client/ui-settings-models/tests/components.client.spec.tsx
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 51
+packages/client/runtime/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/subagent/subagent-acp/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/llm/llm-pi-ai/README.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 140,142
+packages/shell/pwsh-local/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/web/tool-web/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/terminal/terminal/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-deliverables/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/acp/acp/README.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5,24,27-29,34,38,40,48,52,56,79
+.agents/notes/implemented/bug-fix/2026-08-13-safari-textarea-soft-wrap-reflow.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-47
+examples/acp-agent/product-subagent-codex.cordis.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1,17
+packages/subagent/tool-subagent-control/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/subprocess/subprocess/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/llm/llm/README.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 56
+packages/llm/llm-pi-ai/tests/convert.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4,418-462,464-466,469-473,476-477,479,490-496,499-500,502,513-522,525,527,532-555,559-562,566-578,586-587,614-621,665-672
+examples/acp-agent/tests/snapshots/product-subagent-codex/tool-schemas.expected.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 311,322-325
+examples/acp-agent/tests/fixtures/subagent/subagent-claude-code/cordis.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1,23,31
+packages/extensions/tool-cordis/src/api-catalog.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 367-371,3586-3589,4104
+  s_fed0d8d8c69b12::t_c03510ca4a99a8 366
+packages/feedback/message-feedback/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/acp/acp/tests/bridge.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 3,32-42,92-158,189,199
+packages/util/home-paths/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/core/agent-default-model/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/skill/skill-badge/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-agent-preset/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/llm/llm-deepseek/README.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 20,44,46
+scripts/ts-project.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 14-19,33,37-38,90-95
+.github/workflows/ci.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 455,458-460,665
+packages/core/agent-loop/tests/contract-regressions.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 65
+packages/client/schema-form/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/feature/2026-08-12-product-subagent-one-shot-background-tasks.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-6
+packages/host/apiproxy/README.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 61
+.agents/notes/implemented/feature/2026-07-07-mcp-client-plugin.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 144-148,192-203,208-210,221
+packages/core/tools/README.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 118,123,180
+packages/host/directory-picker/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/test-support/llm-mock-server/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/host/plugin-inventory/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/goal/tool-goal/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/subagent/subagent-claude-code/README.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/util/output-retention/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+apps/web/tests/snapshots/question-composer/composed.expected.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4-5
+apps/cli/config/agent-presets/cordis/agent.cordis.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 188-190,197,206
+packages/subagent/tool-subagent/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/host/apiproxy/tests/api-proxy-view.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 10,288-324
+  s_fed0d8d8c69b12::t_74f69819b6b721 325-326
+packages/session/session-persistence-jsonl/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/feature/2026-08-11-collapsible-ask-user-question-card.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-32
+packages/mcp/mcp-client/README.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+.agents/notes/implemented/feature/2026-07-20-code-mode-typed-tool-returns.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 17,52,76,82,96-99,114
+packages/client/ui-skill/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/feature/2026-08-12-product-subagent-one-shot-background-tasks.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-70
+.agents/notes/implemented/feature/2026-08-12-product-subagent-one-shot-background-tasks.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-70
+examples/headless-agent/tests/fixtures/deepseek-defaults.cordis.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 9-10
+packages/terminal/terminal-bash/src/index.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 63-66
+apps/web/tests/pwsh-terminal.overlay.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 2-10,14-16,23-30
+.agents/notes/implemented/architecture/2026-07-30-config-plane-boundaries.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/acp/acp/README.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5,24,27-29,34,38,40,48,52,56,79
+packages/extensions/tool-cordis/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+examples/acp-agent/tests/snapshots/code-mode-read-image/system-prompt.expected.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-459
+packages/jobs/tool-jobs/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+docs/testing.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/client/ui-settings-models/tests/onboarding-dialog.client.spec.tsx
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 32
+packages/client/ui-settings-plugins/README.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 9,11,15,38-39
+packages/client/ui-model-selection/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+apps/web/tests/cordis-tool-round.e2e.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 50
+packages/goal/command-goal/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/testing/2026-08-12-required-python-runtime-pull-request-ci.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 13,17
+packages/sandbox/sandbox-local/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/fs/fs-sandbox/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-settings-plugins/src/client/ConfigurablePluginsTab.tsx
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-8,10,13,21,23-42
+packages/host/webserver/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-layout/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/subagent/subagent-codex/README.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 30-32,41-46,52,76,80,84,88,96
+packages/client/ui-settings-models/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/mcp/mcp-client/README.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 68,78-79,101,105,116
+packages/client/ui-goal/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/settings/settings/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+website/docs.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 395,411
+packages/bundle/base/README.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5
+docs/config-catalog.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+examples/acp-agent/tests/snapshots/max-tokens-continue/session.jsonl
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-33
+packages/client/ui-settings-plugins/README.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 9,11,15,38-39
+examples/acp-agent/tests/snapshots/both-mode-turn/tool-schemas.expected.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 249
+packages/client/ui-commands/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/core/tools/src/code-mode.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 9,52-53,67-69,564-569
+examples/acp-agent/tests/fs-diff-bound.cordis.snapshot.yml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 44
+examples/acp-agent/tests/snapshots/advanced-toolchain/tool-schemas.expected.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 446
+packages/client/ui-primitives/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/architecture/2026-08-12-plugin-owned-settings-surface.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-61
+packages/runtime-diagnostics/invariants/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/subagent/subagent-spawn-in-process/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-attachment/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/web/web-fetch-http/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+examples/acp-agent/tests/fixtures/subagent/subagent-codex/driver.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 34-37,51
+packages/credentials/credentials/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+docs/user/guide/index.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 9
+docs/architecture.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 133
+packages/client/ui-settings-plugins/src/client/tab-store.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-123
+packages/llm/llm-pi-ai/tests/provider-apis.e2e.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 14,121,126-132,134
+packages/llm/llm-pi-ai/README.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+docs/user/guide/index.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+packages/guard/repeat-tool-reminder/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/host/apiproxy/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/storage/storage-sqlite/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/connection/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/typert/loader/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/terminal/terminal-bash/tests/index.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 211
+packages/guard/timeout-policy/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/mcp/mcp-client/tests/mcp-client.e2e.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 22,25-26,48-74,98,112-113,120,176,178,182-192,376,382-383
+packages/credentials/credentials-local/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/feature/2026-07-22-web-multimodal-image-input-and-durable-attachments.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 19,117,131,151,157,160-162,168,198-209,216
+.agents/notes/implemented/testing/2026-08-12-required-python-runtime-pull-request-ci.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+docs/subsystems/llm-streaming.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 162-182,202-203,241,299-300,330-335
+  s_fed0d8d8c69b12::t_6d488ea8f8826e 160-161
+packages/client/ui-settings-plugins/tests/stores.client.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 11,384,464,542-668
+  s_fed0d8d8c69b12::t_d8950892ca0caf 669
+packages/core/tools/src/py-types.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 741
+scripts/verify-optional-dependency-imports.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-214
+.agents/notes/implemented/simplification/2026-07-23-acp-automation-only-protocol.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 11,17,19-21,29,35,49-54,59
+packages/client/ui-settings-general/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/core/agent-loop/tests/loop.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1195-1200,1206-1207,1210-1217,1229-1245
+examples/acp-agent/tests/snapshots/advanced-toolchain/system-prompt.expected.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 139
+.agents/notes/implemented/bug-fix/2026-08-04-large-history-pagination-call-stack.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-6
+packages/client/hmr/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/architecture/2026-07-30-config-plane-boundaries.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 9-10
+packages/terminal/terminal-bash/README.i18n.yaml
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 5-6
+docs/config-catalog.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 32,862,2373
+packages/client/ui-settings/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/client/ui-jobs/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/host/apiproxy/tests/api-proxy-config.spec.ts
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 324-328,359-360,398-404,444-447,451-454,554-557,562-565
+packages/extensions/cordis-host-runner/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/todo/tool-todo/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+packages/bundle/web-app/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/bug-fix/2026-08-04-large-history-pagination-call-stack.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 1-27
+packages/attachment/attachment/package.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 4
+.agents/notes/implemented/architecture/2026-07-24-adapter-owned-reasoning-effort-capabilities.zh.md
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 17
+examples/acp-agent/tests/snapshots/product-subagent-both/tool-schemas.expected.json
+  s_fed0d8d8c69b12::t_87ddf1fc1ed789 311,322-325,336,347-350
+pnpm-lock.yaml
+  s_fed0d8d8c69b12::t_ba66de6d16830e 12,793-795,5491-5496,7505-7506,13176-13177,18600
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "d6f3965e8ad62bc99e00fa091c16fc122e7999cc",
+  "prompts": {},
+  "sessions": {
+    "s_fed0d8d8c69b12": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b82e668d-041b-48be-8e48-6f2fd94ee60c",
+        "model": "MiniMax-M3"
+      },
+      "human_author": "quanwei1 <quanwei1@xiaohongshu.com>"
+    }
+  }
+}
