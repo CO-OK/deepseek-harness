@@ -1,0 +1,83 @@
+docs/cookbook/adding-a-team-bundle/reference.i18n.yaml
+  s_36156d0a510878::t_a97b762b24b9dc 5
+  s_36156d0a510878::t_f2e52de92dc5fa 6
+docs/cookbook/adding-a-team-bundle/reference.md
+  s_36156d0a510878::t_5de8edc7b7fd3a 7,19,86
+  s_36156d0a510878::t_3f97c899480883 5
+docs/cookbook/adding-a-team-bundle/walkthrough.zh.md
+  s_36156d0a510878::t_5de8edc7b7fd3a 7,15,301,343,381-382,410-412
+  s_36156d0a510878::t_0de80969641c2b 23-24
+  s_36156d0a510878::t_de1f43bcfb4f76 73-74
+  s_36156d0a510878::t_670978890ab60c 404
+  s_36156d0a510878::t_a1ae97cd5077a6 383
+  s_36156d0a510878::t_e9bd36289625fa 384
+  s_36156d0a510878::t_66da8b222b6133 307-308,312-314,317-322,324-325,329,336,339
+  s_36156d0a510878::t_4346a2d877aab0 153-154
+  s_36156d0a510878::t_1024b886361f75 352-353
+  s_36156d0a510878::t_970d4694e0e14a 332-333,337
+  s_36156d0a510878::t_a9922836b9c3c3 215,219-226,231
+  s_36156d0a510878::t_2b790d5e7bf553 5
+docs/cookbook/adding-a-team-bundle/troubleshooting.i18n.yaml
+  s_36156d0a510878::t_f2e52de92dc5fa 6
+  s_36156d0a510878::t_a97b762b24b9dc 5
+docs/cookbook/adding-a-team-bundle/reference.zh.md
+  s_36156d0a510878::t_b1c010cf31f87c 5
+  s_36156d0a510878::t_5de8edc7b7fd3a 19
+docs/cookbook/adding-a-team-bundle/troubleshooting.zh.md
+  s_36156d0a510878::t_8e87f968d22681 5
+  s_36156d0a510878::t_5de8edc7b7fd3a 17,38-41,51-52,63,69,71,75,77,89,91,95,100
+docs/cookbook/adding-a-team-bundle/troubleshooting.md
+  s_36156d0a510878::t_2d617d0c41edec 5
+  s_36156d0a510878::t_5de8edc7b7fd3a 17,34,38-41,51-52,63,69,71,75,77,89,91,95,99-100,102
+docs/cookbook/adding-a-team-bundle/walkthrough.i18n.yaml
+  s_36156d0a510878::t_425c9733d877af 5
+  s_36156d0a510878::t_896f1deb246c37 6
+docs/cookbook/adding-a-team-bundle/walkthrough.md
+  s_36156d0a510878::t_64402d966e290e 301-302,306-308,311-313,318-319,323,333
+  s_36156d0a510878::t_5115e62b4cde42 209,213-220,225
+  s_36156d0a510878::t_5550129fffc65b 316,330
+  s_36156d0a510878::t_998a8cc321a9b3 7,15,295,337
+  s_36156d0a510878::t_99be654569f170 314-315
+  s_36156d0a510878::t_4e50376cd564e1 326-327,331
+  s_36156d0a510878::t_7132a37bfc7903 394
+  s_36156d0a510878::t_ac27b09c3366c3 5
+  s_36156d0a510878::t_beb0be272159a4 373-374,400-402
+docs/cookbook/adding-a-team-bundle.i18n.yaml
+  s_36156d0a510878::t_425c9733d877af 5
+  s_36156d0a510878::t_896f1deb246c37 6
+docs/cookbook/adding-a-team-bundle.zh.md
+  s_36156d0a510878::t_cb1e6b7cf51e9b 8,73,299
+  s_36156d0a510878::t_b6d4f2dc8bb78e 169,203
+  s_36156d0a510878::t_94d597e0af3ca7 5,10,301
+  s_36156d0a510878::t_5de8edc7b7fd3a 21,26-27,33,35,37,47,49,51,53-55,57,63-65,98,101-102,104,112,114,119,121,123,133,135,153,167,172,174,178,209-210,212,214,234,238,240,244-246,254-255,258,271,274,276
+  s_36156d0a510878::t_0172ef331b22d1 94
+  s_36156d0a510878::t_a2e7fcde8c8201 260
+  s_36156d0a510878::t_0850652559444f 248
+  s_36156d0a510878::t_82158ffb88ca6b 9,300
+  s_36156d0a510878::t_fdedfa4a5e337b 262
+  s_36156d0a510878::t_3e144cefad8903 108
+  s_36156d0a510878::t_1d9b92efc4ea4c 247
+docs/cookbook/adding-a-team-bundle.md
+  s_36156d0a510878::t_1faf206bac0683 261
+  s_36156d0a510878::t_a5d8aff2720370 10
+  s_36156d0a510878::t_ebc5295b250179 8
+  s_36156d0a510878::t_5de8edc7b7fd3a 5,17,21,26-27,31,33,35,37,47,49,51,53-55,57,61-65,73,94,98,101-104,108,112,114,118-123,133,135,153,167,169,172,174,178,203,207,209-210,212,214,234,238,240,244-248,254-260,271-272,274,276,299-301
+  s_36156d0a510878::t_2fe19dd5064214 262
+  s_36156d0a510878::t_39abd465219444 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "6ebd868c8a0cfa650f6c1789638ccbf066ce4046",
+  "prompts": {},
+  "sessions": {
+    "s_36156d0a510878": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "85d440d3-e8d1-48c9-b3bf-5c064734d46b",
+        "model": "MiniMax-M3"
+      },
+      "human_author": "quanwei1 <quanwei1@xiaohongshu.com>"
+    }
+  }
+}
